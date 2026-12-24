@@ -59,4 +59,4 @@ ram.runtime = "50M"
     main.url = "/"
 
     [resources.nodejs]
-    version = "24"
+    version = "20"
